@@ -1,0 +1,9 @@
+{
+  "last_scan_started": "2026-12-05T13:51:27.473821+00:00",
+  "last_scan_finished": "2026-12-05T13:53:55.765046+00:00",
+  "last_error": "429 Client Error: Too Many Requests for url: https://gamma-api.polymarket.com/public-search?q=Will+Stanford+be+selected+as+a+top+5+seed+in+the+2027+Division+I+Men%27s+College+B&limit_per_type=5&events_status=active",
+  "scan_mode": "fresh",
+  "scans_in_history": 500,
+  "github_actions": true,
+  "kalshi_funnel": {}
+}
