@@ -1,0 +1,9 @@
+{
+  "last_scan_started": "2026-12-12T10:45:34.966868+00:00",
+  "last_scan_finished": "2026-12-12T10:47:53.722414+00:00",
+  "last_error": "500 Server Error: Internal Server Error for url: https://gamma-api.polymarket.com/public-search?q=Will+the+Washington+Pro+Basketball+team+win+at+least+65+games+in+the+2026-27+reg&limit_per_type=5&events_status=active",
+  "scan_mode": "fresh",
+  "scans_in_history": 500,
+  "github_actions": true,
+  "kalshi_funnel": {}
+}

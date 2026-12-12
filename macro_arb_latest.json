@@ -1,0 +1,9 @@
+{
+  "macro_market_counts": {},
+  "matched_pairs": 0,
+  "opportunity_count": 0,
+  "opportunities": [],
+  "matched_pair_summaries": [],
+  "scanned_at": "2026-12-12T10:45:34.966868+00:00",
+  "error": "500 Server Error: Internal Server Error for url: https://gamma-api.polymarket.com/public-search?q=Will+the+Washington+Pro+Basketball+team+win+at+least+65+games+in+the+2026-27+reg&limit_per_type=5&events_status=active"
+}
