@@ -1,0 +1,9 @@
+{
+  "macro_market_counts": {},
+  "matched_pairs": 0,
+  "opportunity_count": 0,
+  "opportunities": [],
+  "matched_pair_summaries": [],
+  "scanned_at": "2026-12-19T14:41:51.600908+00:00",
+  "error": "429 Client Error: Too Many Requests for url: https://gamma-api.polymarket.com/public-search?q=Will+Buffalo+make+the+9th+Overall+Pick+in+the+2027+Pro+Football+Draft&limit_per_type=5&events_status=active"
+}
