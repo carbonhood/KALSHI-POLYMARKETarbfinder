@@ -1,0 +1,102 @@
+{
+  "macro_market_counts": {
+    "kalshi": 58,
+    "polymarket": 4821,
+    "forecastex": 0,
+    "kalshi_clean": 7336
+  },
+  "kalshi_funnel": {
+    "raw_fetched": 8619,
+    "dropped_mve": 0,
+    "dropped_horizon": 227,
+    "dropped_no_prices": 0,
+    "dropped_book_quality": 1056,
+    "clean_extracted": 7336,
+    "extract_horizon_days": 150,
+    "category_passed": 58,
+    "dropped_category": 7278
+  },
+  "matched_pairs": 8,
+  "opportunity_count": 0,
+  "opportunities": [],
+  "matched_pair_summaries": [
+    {
+      "event_label": "Federal Reserve (2027-01)",
+      "match_method": "event_cluster_equivalent_outcome",
+      "confidence": 0.95,
+      "platform_a": "Polymarket",
+      "platform_b": "Kalshi",
+      "market_a": "Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?",
+      "market_b": "Will the Federal Reserve Cut rates by >25bps at their January 2027 meeting?"
+    },
+    {
+      "event_label": "Federal Reserve (2027-01)",
+      "match_method": "event_cluster_equivalent_outcome",
+      "confidence": 0.95,
+      "platform_a": "Polymarket",
+      "platform_b": "Kalshi",
+      "market_a": "Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?",
+      "market_b": "Will the Federal Reserve Cut rates by 25bps at their January 2027 meeting?"
+    },
+    {
+      "event_label": "Federal Reserve (2027-01)",
+      "match_method": "event_cluster_equivalent_outcome",
+      "confidence": 0.95,
+      "platform_a": "Polymarket",
+      "platform_b": "Kalshi",
+      "market_a": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+      "market_b": "Will the Federal Reserve Hike rates by 0bps at their January 2027 meeting?"
+    },
+    {
+      "event_label": "Federal Reserve (2027-01)",
+      "match_method": "event_cluster_equivalent_outcome",
+      "confidence": 0.95,
+      "platform_a": "Polymarket",
+      "platform_b": "Kalshi",
+      "market_a": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+      "market_b": "Will the Federal Reserve Hike rates by 25bps at their January 2027 meeting?"
+    },
+    {
+      "event_label": "Federal Reserve (2027-01)",
+      "match_method": "event_cluster_equivalent_outcome",
+      "confidence": 0.95,
+      "platform_a": "Polymarket",
+      "platform_b": "Kalshi",
+      "market_a": "Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?",
+      "market_b": "Will the Federal Reserve Hike rates by >25bps at their January 2027 meeting?"
+    },
+    {
+      "event_label": "U3 Unemployment release (2026-12)",
+      "match_method": "event_cluster_equivalent_outcome",
+      "confidence": 0.95,
+      "platform_a": "Polymarket",
+      "platform_b": "Kalshi",
+      "market_a": "Will the December 2026 unemployment rate be 3.9%?",
+      "market_b": "Will the seasonally adjusted U.S. unemployment rate (U-3) for December 2026 be exactly 3.9%?"
+    },
+    {
+      "event_label": "U3 Unemployment release (2026-12)",
+      "match_method": "event_cluster_equivalent_outcome",
+      "confidence": 0.95,
+      "platform_a": "Polymarket",
+      "platform_b": "Kalshi",
+      "market_a": "Will the December 2026 unemployment rate be 4.0%?",
+      "market_b": "Will the seasonally adjusted U.S. unemployment rate (U-3) for December 2026 be exactly 4.0%?"
+    },
+    {
+      "event_label": "U3 Unemployment release (2026-12)",
+      "match_method": "event_cluster_equivalent_outcome",
+      "confidence": 0.95,
+      "platform_a": "Polymarket",
+      "platform_b": "Kalshi",
+      "market_a": "Will the December 2026 unemployment rate be 4.1%?",
+      "market_b": "Will the seasonally adjusted U.S. unemployment rate (U-3) for December 2026 be exactly 4.1%?"
+    }
+  ],
+  "liquidity_config": {
+    "enrich_on_scan": true,
+    "min_fillable_contracts": 5,
+    "min_volume_24h": 0
+  },
+  "scanned_at": "2026-12-26T22:28:02.515253+00:00"
+}
