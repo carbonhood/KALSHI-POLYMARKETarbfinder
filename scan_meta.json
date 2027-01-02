@@ -1,0 +1,19 @@
+{
+  "last_scan_started": "2027-01-02T16:52:40.707807+00:00",
+  "last_scan_finished": "2027-01-02T17:01:20.640233+00:00",
+  "last_error": null,
+  "scan_mode": "fresh",
+  "scans_in_history": 500,
+  "github_actions": true,
+  "kalshi_funnel": {
+    "raw_fetched": 8619,
+    "dropped_mve": 0,
+    "dropped_horizon": 227,
+    "dropped_no_prices": 0,
+    "dropped_book_quality": 98,
+    "clean_extracted": 8294,
+    "extract_horizon_days": 150,
+    "category_passed": 118,
+    "dropped_category": 8176
+  }
+}
